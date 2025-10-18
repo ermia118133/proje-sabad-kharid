@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title> فروشگاه ارمیا و جواد</title>
+    <link
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-font-face.css" />
+      <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <h1>فروشگاه — ارمیا و جواد</h1>
+      </div>
+      <div class="controls">
+        <div
+          class="filters"
+          id="categoryFilters"
+          aria-label="category filters"
+        ></div>
+        <div class="searchBar">
+          <input id="searchInput" placeholder="جستجوی محصول..." />
+          <select id="sortSelect">
+            <option value="default">مرتب‌سازی</option>
+            <option value="price-asc">قیمت: کم → زیاد</option>
+            <option value="price-desc">قیمت: زیاد → کم</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <main>
+        <div class="products-grid" id="productList">
+          <article
+            class="card"
+            data-id="p1"
+            data-category="کفش"
+            data-price="119900"
+          >
+            <div class="thumb">
+              <img
+                src="./img/shoes.jpg"
+                alt="Running Shoes"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">کفش رانینگ </div>
+              <div class="desc">کفش سبک و تنفس‌پذیر برای دویدن.</div>
+              <div class="badge">کفش</div>
+              <div class="card-footer">
+                <div class="price">119,900 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p2"
+            data-category="لباس"
+            data-price="79900"
+          >
+            <div class="thumb">
+              <img
+                src="./img/t shirt.jpg"
+                alt="Cotton Shirt"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">پیراهن نخی آبی</div>
+              <div class="desc">پیراهن نرم و راحت برای استفاده روزمره.</div>
+              <div class="badge">لباس</div>
+              <div class="card-footer">
+                <div class="price">79,900 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p3"
+            data-category="الکترونیک"
+            data-price="249900"
+          >
+            <div class="thumb">
+              <img
+                src="./img/airpods 2.jpg"
+                alt="Headphones"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">هدفون بی‌سیم Pro</div>
+              <div class="desc">حذف نویز و کیفیت صدای بالا.</div>
+              <div class="badge">الکترونیک</div>
+              <div class="card-footer">
+                <div class="price">249,900 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p4"
+            data-category="کیف"
+            data-price="159000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/bag.jpg"
+                alt="Backpack"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">کوله‌پشتی </div>
+              <div class="desc">ضد آب و مناسب برای گردش و سفر.</div>
+              <div class="badge">کیف</div>
+              <div class="card-footer">
+                <div class="price">159,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p5"
+            data-category="ساعت"
+            data-price="299000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/wach.jpg"
+                alt="Watch"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">ساعت کلاسیک</div>
+              <div class="desc">بند چرمی و صفحه‌ی شیک.</div>
+              <div class="badge">ساعت</div>
+              <div class="card-footer">
+                <div class="price">299,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p6"
+            data-category="کفش"
+            data-price="189000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/shoes 2.jpg"
+                alt="Formal Shoes"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">کفش رسمی مردانه</div>
+              <div class="desc">چرم اصل با طراحی مدرن.</div>
+              <div class="badge">کفش</div>
+              <div class="card-footer">
+                <div class="price">189,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p7"
+            data-category="اکسسوری"
+            data-price="89000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/sun glass.webp"
+                alt="Sunglasses"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">عینک آفتابی Sunset</div>
+              <div class="desc">لنز UV و فریم سبک.</div>
+              <div class="badge">اکسسوری</div>
+              <div class="card-footer">
+                <div class="price">89,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p8"
+            data-category="لباس"
+            data-price="349000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/kapshen.jpg"
+                alt="Jacket"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">کاپشن زمستانی</div>
+              <div class="desc">گرم، سبک و ضد آب.</div>
+              <div class="badge">لباس</div>
+              <div class="card-footer">
+                <div class="price">349,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p9"
+            data-category="الکترونیک"
+            data-price="319900"
+          >
+            <div class="thumb">
+              <img
+                src="./img/hedset.jpg"
+                alt="Gaming Headset"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">هدست گیمینگ X</div>
+              <div class="desc">میکروفون جداشدنی و صدای فراگیر.</div>
+              <div class="badge">الکترونیک</div>
+              <div class="card-footer">
+                <div class="price">319,900 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p10"
+            data-category="کیف"
+            data-price="99000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/bag 2.webp"
+                alt="Crossbody Bag"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">کیف دوشی کوچک</div>
+              <div class="desc">مناسب برای لوازم روزمره.</div>
+              <div class="badge">کیف</div>
+              <div class="card-footer">
+                <div class="price">99,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p11"
+            data-category="لپتاپ"
+            data-price="1250000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/labtop.jpg"
+                alt="Laptop"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">لپ‌تاپ UltraBook</div>
+              <div class="desc">سبک، سریع و مناسب برای توسعه‌دهندگان.</div>
+              <div class="badge">لپتاپ</div>
+              <div class="card-footer">
+                <div class="price">1,250,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p12"
+            data-category="الکترونیک"
+            data-price="45000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/charger.jpg"
+                alt="Charger"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">شارژر سریع 30W</div>
+              <div class="desc">شارژ سریع و ایمن برای گوشی‌ها.</div>
+              <div class="badge">الکترونیک</div>
+              <div class="card-footer">
+                <div class="price">45,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p13"
+            data-category="اکسسوری"
+            data-price="55000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/kif charmi.jpg"
+                alt="Wallet"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">کیف پول چرمی</div>
+              <div class="desc">کیف پول کوچک با فضا برای کارت‌ها.</div>
+              <div class="badge">اکسسوری</div>
+              <div class="card-footer">
+                <div class="price">55,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p14"
+            data-category="لباس"
+            data-price="129000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/hodi.jpeg"
+                alt="Hoodie"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">هودی اسپرت</div>
+              <div class="desc">نرم و گرم، مناسب فصل پاییز و زمستان.</div>
+              <div class="badge">لباس</div>
+              <div class="card-footer">
+                <div class="price">129,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-id="p15"
+            data-category="ساعت"
+            data-price="98000"
+          >
+            <div class="thumb">
+              <img
+                src="./img/wach 2.jpg"
+                alt="Sport Watch"
+                onerror="this.onerror=null;this.src='https://via.placeholder.com/600x400?text=No+Image'"
+              />
+            </div>
+            <div class="card-body">
+              <div class="title">ساعت اسپورت</div>
+              <div class="desc">مقاوم در برابر آب با سنسور ضربان قلب.</div>
+              <div class="badge">ساعت</div>
+              <div class="card-footer">
+                <div class="price">98,000 تومان</div>
+                <button class="btn btn-primary btn-add">افزودن</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 16px; color: var(--muted)">
+          <div style="font-weight: 800; margin-bottom: 8px">فیلتر قیمت</div>
+          <div class="price-filters">
+            <label class="price-radio"
+              ><input type="radio" name="priceRange" value="all" checked />
+              همه</label
+            >
+            <label class="price-radio"
+              ><input type="radio" name="priceRange" value="under100" /> زیر
+              100,000</label
+            >
+            <label class="price-radio"
+              ><input type="radio" name="priceRange" value="100to200" /> 100,000
+              — 200,000</label
+            >
+            <label class="price-radio"
+              ><input type="radio" name="priceRange" value="above200" /> بالای
+              200,000</label
+            >
+          </div>
+        </div>
+      </main>
+
+      <aside class="cart">
+        <h2>سبد خرید</h2>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="total" id="cartTotal">جمع کل: 0</div>
+        <div style="margin-top: 12px; display: flex; gap: 8px">
+          <button id="btnClear" class="btn btn-ghost">پاک کردن</button>
+          <button id="btnCheckout" class="btn btn-primary">پرداخت</button>
+        </div>
+      </aside>
+    </div>
+    <script src="./t2.js">
+    </script>
+  </body>
+</html>
